@@ -1,0 +1,29 @@
+// File: input/obfuscated.mc
+
+int fxz(int x1, int x2) {
+    int a39 = x1 - (-x2); // Expression to simplify
+    int unused = 1234;     // Dead code
+    return a39;
+}
+
+int main() {
+    int var1 = 3;
+    int var2 = 4;
+    int useless = 0;       // Dead code
+    int obf_result = 0;
+    
+    int selector = 1;
+    while (selector > 0) {
+        switch(selector) {
+            case 1:
+                obf_result = fxz(var1, var2);
+                selector = 2;
+                break;
+            case 2:
+                // This part is just to show control flow obfuscation
+                selector = 0;
+                break;
+        }
+    }
+    return 0;
+}
