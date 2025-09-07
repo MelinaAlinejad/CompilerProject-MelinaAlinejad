@@ -13,7 +13,7 @@ public class MiniCLexer {
 
     public List<String> tokenize() {
         List<String> tokens = new ArrayList<>();
-        // اینجا می‌توانی توکن‌ها را ساده شبیه‌سازی یا دستی اضافه کنی
+
         return tokens;
     }
 }
